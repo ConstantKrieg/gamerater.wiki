@@ -1,6 +1,6 @@
 # RaceGameRater
 
-RaceGameRater is a website for people to review and discuss different racing simulators. A normal user can write reviews for games and  also comment on other reviews. You can view all reviews as one list and dynamically search single reviews among them. You can also view one publisher or game individually and see all reviews associated with them. 
+RaceGameRater is a website for people to review and discuss different racing simulators. A normal user can write reviews for games and  also comment on other reviews. You can view all reviews as one list and dynamically search single reviews among them. You can also view one publisher or game individually and see all reviews associated with them. My focus was mostly in the frontend to make it smooth and easy to use. 
 
 Because authentic racing games aren't so frequent, only an admin can add platforms, publishers or games. This way it's easier to keep the database clean. Admin can also remove any review or comment made by any user. Right now there are no way to ban an user so creating that would be the next step from developers point of view. 
 
