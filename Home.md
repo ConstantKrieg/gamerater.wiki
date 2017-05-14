@@ -7,3 +7,6 @@ Because authentic racing games aren't so frequent, only an admin can add platfor
 The backend logic is a pretty straight forward REST interface so there isn't many unit tests. I used RSpec and Capybara to make test with. There are couple of unit tests to test backend validations but mostly tests are UI tests done using Capybara. The tests are pretty much covering adding things and showing stuff from database. Couple of them also test that rights to add data is working correctly, for example user not being able to delete anything etc. This could also be a future development that an user could be able to delete it's own reviews or comments. I considered using Travis as my CI tool but ran a bit short on time so decided to scrap it because getting UI tests to work there would have taken some time.  
 
 [Hours used](https://github.com/ConstantKrieg/gamerater/blob/master/dokumentaatio/tuntipaivakirja.pdf)
+
+## Class diagram is the following
+![class_diagram](https://github.com/ConstantKrieg/gamerater/blob/master/dokumentaatio/class_diagram_racegamerater.png?raw=true)
